@@ -4,6 +4,7 @@
 
 * Plugin: Updated Credentials Manager plugin (to v.3.3)
 * Plugin: Updated TMX Comment Provider (T&A Notes) plugin (to v.1.3)
+* Config: Updated regex to hide tag-only segments (to avoid hiding "-" segments)
 
 ## Update 135_csp (2026-10-16)
 
