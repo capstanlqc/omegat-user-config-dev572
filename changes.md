@@ -1,6 +1,6 @@
 # OmegaT (v5.7.3) customization
 
-## Update 136_csp ()
+## Update 136_csp (2026-11-30)
 
 * Plugin: Updated Credentials Manager plugin (to v.3.3)
 * Plugin: Updated TMX Comment Provider (T&A Notes) plugin (to v.1.3)
