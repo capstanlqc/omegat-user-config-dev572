@@ -1,5 +1,9 @@
 # OmegaT (v5.7.3) customization
 
+## Update 137_cs0 (2026-12-09)
+
+* Script: Updated `scripts/project_changed/checkOMTversion.groovy` to allow new 5.7.4 version
+
 ## Update 136_csp (2026-11-30)
 
 * Plugin: Updated Credentials Manager plugin (to v.3.3)
