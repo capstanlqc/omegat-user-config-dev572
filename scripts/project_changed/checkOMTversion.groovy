@@ -9,6 +9,7 @@
  * @changed: Kos    2025-01-14 -- close the project only after the user has been informed
  * @changed: Kos    2025-02-12 -- place the information message in the center of the active screen
  * @changed: Kos    2025-05-29 -- disable running on non-cApStAn builds of OmegaT
+ * @changed: Kos    2026-12-09 -- updated for 5.7.4 release
  */
 
 import java.awt.Desktop
@@ -34,10 +35,11 @@ if ((!omtVendor) || (omtVendor != "cApStAn")) {
     return
 }
 
-reqVersion = "5.7.3"
+reqVersion = "5.7.4"
 // 57b1bb571 was used for Windows 5.7.3, e363cb094 was used for Mac 5.7.3
-// 911305e31 is for 5.7.4_0_Beta (both Windows and Mac) -- internal version for testing
-allowedRevisions = ["57b1bb571", "e363cb094", "911305e31", "5d283b539"] // 5d283b539 for 5.7.4 beta
+// 911305e31 5d283b539 is for 5.7.4_0_Beta (both Windows and Mac) -- internal version for testing
+// 096a8ac04 is for 4.7.4 (both Windows and Mac) -- release
+allowedRevisions = ["57b1bb571", "e363cb094", "911305e31", "5d283b539", "096a8ac04"]
 
 winURL="https://cat.capstan.be/OmegaT/exe/OmegaT_${reqVersion}_Windows_64_Signed.exe"
 macURL="https://cat.capstan.be/OmegaT/exe/OmegaT_${reqVersion}_Mac.zip"
